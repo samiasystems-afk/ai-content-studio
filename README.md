@@ -4,7 +4,9 @@ Your own AI video editor, running inside Claude. It **learns your editing style*
 
 There is no app to download and nothing to code. **You use it by talking to Claude** in a session on this repo.
 
-> Second tool coming: an AI **podcast / documentary** editor will live in this same repo as a second skill. Not here yet.
+Two tools live in this repo:
+- **Video editor** (below) — short-form vertical videos in your learned style.
+- **Podcast / documentary editor** — a skill for finishing long-form video podcasts: cinematic teasers, scene-integrated typography, music direction and verified exports. See [`.claude/skills/podcast-documentary-edit/`](.claude/skills/podcast-documentary-edit/SKILL.md). In a session on this repo, say *"use the podcast-documentary-edit skill to edit this episode."* Bring your own channel's brand (logo, fonts, colours) — none is baked in.
 
 ---
 
