@@ -12,3 +12,7 @@ data/
 # Remotion / bundler caches
 .remotion/
 out/
+
+# Python bytecode (e.g. from running scripts/edit_metrics.py)
+__pycache__/
+*.pyc
